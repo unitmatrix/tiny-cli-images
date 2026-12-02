@@ -18,7 +18,7 @@ Use the update script with a stable upstream release version:
 <!-- tiny-cli-images:version:age:start -->
 
 ```sh
-python3 scripts/update.py age 1.3.2
+python3 scripts/update.py age 1.4.0
 ```
 
 <!-- tiny-cli-images:version:age:end -->
