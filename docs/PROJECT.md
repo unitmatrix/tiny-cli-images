@@ -164,7 +164,7 @@ creates the corresponding release tag. For example:
 
 <!-- tiny-cli-images:version:age:start -->
 
-`Update age to 1.3.2` creates `age/v1.3.2`.
+`Update age to 1.4.0` creates `age/v1.4.0`.
 
 <!-- tiny-cli-images:version:age:end -->
 
